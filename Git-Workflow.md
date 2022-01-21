@@ -1,0 +1,1 @@
+![](https://github.com/klack/marlin/blob/d7e6244fd8c6057f692a5c5743973203bae7f5ee/docs/git_flow.png)
