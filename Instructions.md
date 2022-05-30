@@ -1,5 +1,3 @@
-:flag_fr: Traduction française disponible ci-dessous
-
 **What is Luxuri Firmware?**
 It stands for: *Lux Universal RepRap Interface*
 
