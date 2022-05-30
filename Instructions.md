@@ -9,7 +9,7 @@ It is composed of:
 * And the accompanying Marlin 2 firmware for Tenlog machines
 
 **Project Status**
-Alpha 5 Testing:  Test Marlin 2.0.8+
+Alpha 5 Testing:  Test Marlin 2.0.9+
 
 **Instructions**
 ```
@@ -56,7 +56,7 @@ If you find there is a combination missing, let us know and we will add a build 
 
 5.  Install the touchscreen firmware by opening the bottom of the machine and inserting a micro sd card containing only the touchscreen firmware.  Remove the sdcard when finished.
 
-6.  Install the Marlin 2 firmware over USB (250000 baud).
+6.  Install the Marlin 2 firmware over USB (115200 baud).
 
 7.  Be ready on the power-switch until you can verify your motor directions are correct.
 
