@@ -1,1 +1,3 @@
-Welcome to the marlin wiki!
+Welcome to the Luxuri wiki!
+
+Get started here: https://github.com/klack/marlin/wiki/Instructions
