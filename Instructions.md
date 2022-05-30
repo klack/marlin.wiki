@@ -43,7 +43,8 @@ Alternate Boards:
 For example: If you have a Tenlog D3P with 2209 Drivers, an optical Y endstop, and Hictop Titan Extruders you would choose:
    D3P_2209_OpticalY_Titan.hex
 If you find there is a combination missing, let us know and we will add a build for it.
-
+```
+```
 1.  Download the Marlin 2 binary for your printer configuration (or compile from source).
 
 2.  Download the Touchscreen binary.
