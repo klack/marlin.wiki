@@ -60,7 +60,7 @@ If you find there is a combination missing, let us know and we will add a build 
 8. Print out the touch screen frame so you can easily access the sdcard slot in the future, or use an sdcard extender secured with hot glue.
 
 ## Download Files
-https://drive.google.com/drive/folders/1J29EC69lx0prYdS_4dROuABKShP1F3vV
+https://drive.google.com/drive/folders/1EkIQ-dr1vHxTa2snIMHxBTEO7lHJacrt
 
 ## Other Info
 
