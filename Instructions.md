@@ -7,7 +7,7 @@ It is comprised of:
 * The accompanying Marlin 2 firmware for Tenlog machines
 
 Project Status: **Alpha 5 Testing**
-## Instructions
+## Installation
 **WARNING:** Turn the power off before unplugging extruder cables.
 
 **Not Supported**
