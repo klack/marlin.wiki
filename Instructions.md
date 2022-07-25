@@ -16,7 +16,7 @@ Project Status: **Alpha 5 Testing**
 
 To install Luxuri firmware, we need to flash both the printer and screen separately.  Most bed size, driver type, and extruder combinations are pre-compiled.  Choose your firmware file based on your machine's configuration, using the following abbreviations:
 
-For example: If you have a Tenlog D3P with 2208 Drivers, an optical Y endstop, and stock extruders you would choose: `D3P_2208_OpticalY.hex`
+For example: If you have a Tenlog D3P with 2208 Drivers, an optical Y endstop, and stock extruders you would choose: `D3P_2208_OpticalY`
 ```
 Abbreviations:
 Printer Models:
