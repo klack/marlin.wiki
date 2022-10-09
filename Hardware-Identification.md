@@ -5,7 +5,7 @@ If you decide to flash Luxuri firmware onto your printer, you will need to remov
 The builds are identified by a series of text flags that identify which hardware options they support. This page explains how to identify which flags you should use for your specific printer. The specific flags are listed on this page in ***ITALICS***.
 
 ## Identify Your Printer
-Luxuri firmware was created specifically to support the following printers. If you don't have one of these, Luxuri probably will NOT work for you. If you do have one of these printers, you will need to identify the rest of the parts inside your printer. **Luxuri DOES NOT currently support the Tenlog D3 V2 or its new 32-bit mainboard.**
+Luxuri firmware was created specifically to support the following printers. If you don't have one of these, Luxuri probably will NOT work for you. If you do have one of these printers, you will need to identify the rest of the parts inside your printer. **Luxuri DOES NOT currently support the Tenlog D3 V2 with the new 32-bit mainboard.**
 
 * Tenlog D3 Pro - ***D3P***
 * Tenlog D3 - ***D3P***
