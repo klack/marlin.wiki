@@ -49,7 +49,7 @@ To select the correct version of Luxuri, you need to determine which stepper dri
 * On the underside of the stepper driver (opposite the heat sink), there is a microchip that will have the number '2209' printed on it
 * If you have TMC2209 drivers and install the TMC2208 firmware, the printer should work, but all of your stepper motors will turn in reverse, and the linear advance feature will not be enabled
 
-### A4988 - ***A4988***
+### Allegro A4988 - ***A4988***
 * You may have these drivers if your printer was made before 2022
 * On the underside of the stepper driver (opposite the heat sink), there is no microchip with writing on it - the 4988 chip is on the top of the board under the heat sink where you cannot see it
 
