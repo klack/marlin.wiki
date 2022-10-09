@@ -1,5 +1,7 @@
 Over the years, the Tenlog line of IDEX printers has shipped under several different brand names with an array of different hardware. You will have to identify the different parts to determine whether Luxuri firmware is compatible with your printer, and to choose the correct version of the firmware to install.
 
+If you decide to flash Luxuri firmware onto your printer, you will need to remove the bottom cover to access the micro-SD card slot on the display so if you are trying to avoid removing the cover during the hardware identification phase, you should know you will probably have to open it up later anyway.
+
 The builds are identified by a series of text flags that identify which hardware options they support. This page explains how to identify which flags you should use for your specific printer. The specific flags are listed on this page in ***ITALICS***.
 
 ## Identify Your Printer
