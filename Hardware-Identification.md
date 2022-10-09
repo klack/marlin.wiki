@@ -1,4 +1,3 @@
-# Hardware Identification
 Over the years, the Tenlog line of IDEX printers has shipped under several different brand names with an array of different hardware. You will have to identify the different parts to determine whether Luxuri firmware is compatible with your printer, and to choose the correct version of the firmware to install.
 
 The builds are identified by a series of text flags that identify which hardware options they support. This page explains how to identify which flags you should use for your specific printer. The specific flags are listed on this page in ***ITALICS***.
