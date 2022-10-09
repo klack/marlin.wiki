@@ -39,12 +39,12 @@ Luxuri only supports TJC model displays made by Nextion. Look for the following 
 ## Identify Stepper Drivers
 To select the correct version of Luxuri, you need to determine which stepper drivers you have. Most Tenlog printers shipped with TMC2208 drivers, but if you are not sure, you can unplug a driver from the board to determine which type it is. The following should allow you to identify which 
 
-### TMC2208 - ***2208***
+### TMC 2208 - ***2208***
 * By far the most common stepper shipped by Tenlog
 * On the underside of the stepper driver (opposite the heat sink), there is a microchip that will have the number '2208' printed on it
 * The linear advance feature does not work with the 2208 driver because of a bug in the driver hardware
 
-### TMC2209 - ***2209***
+### TMC 2209 - ***2209***
 * You probably only have this driver if you bought your printer from an Amazon listing that specifically advertised '2209' drivers
 * On the underside of the stepper driver (opposite the heat sink), there is a microchip that will have the number '2209' printed on it
 * If you have TMC2209 drivers and install the TMC2208 firmware, the printer should work, but all of your stepper motors will turn in reverse, and the linear advance feature will not be enabled
@@ -54,6 +54,8 @@ To select the correct version of Luxuri, you need to determine which stepper dri
 * On the underside of the stepper driver (opposite the heat sink), there is no microchip with writing on it - the 4988 chip is on the top of the board under the heat sink where you cannot see it
 
 ![The underside of a TMC2209](h)
+
+![The underside of an Allegro A4988](h)
 
 
 ## Identify Your Extruders
