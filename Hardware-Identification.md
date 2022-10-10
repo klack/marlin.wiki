@@ -23,8 +23,10 @@ Luxuri supports the older 8-bit mainboards sold by Tenlog and others, but does n
 * If there is a version label on the board itself that is no greater than V2.X, Luxuri should be compatible. The first 32-bit board is V3.0.
 
 ![Example of a compatible mainboard version](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_mainboard/MainboardV2.jpg)  
+Example of a compatible mainboard version
 
 ![The INCOMPATIBLE 32-bit V3.0 board](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_mainboard/32-bitMainBoard.jpg)  
+The INCOMPATIBLE 32-bit V3.0 board
 
 
 ## Identify Your Display
@@ -33,10 +35,10 @@ Luxuri only supports TJC model displays made by Nextion. Look for the following 
 * The board itself is blue
 * There is a model number printed on the display board that starts with the letters "TJC"
 
-![Example of a TJC display](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_display/TJC4827X343_011_P02.jpg)
+![Example of a TJC display](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_display/TJC4827X343_011_P02.jpg)  
 Example of a TJC display  
 
-![A valid model number](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_display/TjcModelNumber.jpg)
+![A valid model number](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_display/TjcModelNumber.jpg)  
 A valid model number  
 
 
@@ -57,10 +59,10 @@ To select the correct version of Luxuri, you need to determine which stepper dri
 * You may have these drivers if your printer was made before 2022
 * On the underside of the stepper driver (opposite the heat sink), there is no microchip with writing on it - the 4988 chip is on the top of the board under the heat sink where you cannot see it
 
-![The underside of a TMC2209](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_steppers/TMC2209.jpg)
+![The underside of a TMC2209](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_steppers/TMC2209.jpg)  
 The underside of a TMC2209  
 
-![The underside of an Allegro A4988](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_steppers/A4988.jpg)
+![The underside of an Allegro A4988](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_steppers/A4988.jpg)  
 The underside of an Allegro A4988  
 
 
@@ -73,10 +75,10 @@ There have been several different extruders offered for the D3 printer line, but
 * If you install firmware for Titan extruders, but you do not have Titan extruders, your right-hand (E2) extruder will probably turn backwards
 * They look like the following pictures:
 
-![Titan extruder front view](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_extruders/HictopTitanExtruderFront.jpg)
+![Titan extruder front view](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_extruders/HictopTitanExtruderFront.jpg)  
 Titan extruder front view  
 
-![Titan extruder side views](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_extruders/HictopTitanExtruderSides.jpg)
+![Titan extruder side views](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_extruders/HictopTitanExtruderSides.jpg)  
 Titan extruder side views  
 
 
@@ -90,10 +92,10 @@ Some of the Tenlog printers use mechanical switches for endstops, while others u
 * Shines a red light while the printer is on
 * Never makes physical contact with anything
 
-![Optical Y Endstop](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_endstops/OpticalEndstop.jpg)
+![Optical Y Endstop](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_endstops/OpticalEndstop.jpg)  
 Optical Y Endstop  
 
-![Example Mechanical Endstop Switch](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_endstops/MechanicalEndstop.jpg)
+![Example Mechanical Endstop Switch](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_endstops/MechanicalEndstop.jpg)  
 Example Mechanical Endstop Switch  
 
 
@@ -105,3 +107,4 @@ None of the Tenlog printers come with a bed sensor so if you have one, you proba
 If you don't know if you have an AC bed heater, you almost certainly don't have one. It is a pretty ambitious upgrade that you probably would have done yourself. If you have one, look for build flag ***ACBed***.
 
 [How to install an AC Bed Heater](https://www.youtube.com/watch?v=1VyFejiKkSQ)
+
