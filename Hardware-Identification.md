@@ -22,9 +22,9 @@ Luxuri supports the older 8-bit mainboards sold by Tenlog and others, but does n
 * If your printer uses a full-sized SD card, Luxuri should be compatible. The 32-bit mainboards use a microSD card also known as a TF card.
 * If there is a version label on the board itself that is no greater than V2.X, Luxuri should be compatible. The first 32-bit board is V3.0.
 
-![Example of a compatible mainboard version](h)
+![Example of a compatible mainboard version](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_mainboard/MainboardV2.jpg)
 
-![The INCOMPATIBLE 32-bit V3.0 board](h)
+![The INCOMPATIBLE 32-bit V3.0 board](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_mainboard/32-bitMainBoard.jpg)
 
 
 ## Identify Your Display
@@ -64,10 +64,10 @@ To select the correct version of Luxuri, you need to determine which stepper dri
 There have been several different extruders offered for the D3 printer line, but to install Luxuri firmware, you only need to determine whether you have Titan extruders or anything else.
 
 ### How to identify Titan extruders - ***Titan***:
-* They do not have "E1" or "E2" or any other text printed on the cover
+* They DO NOT have "E1" or "E2" or any other text printed on the cover
 * The filament release lever sticks straight up out of the top of the extruder
 * If you install firmware for Titan extruders, but you do not have Titan extruders, your right-hand (E2) extruder will probably turn backwards
-* They look like the following pictures
+* They look like the following pictures:
 
 ![Titan extruder front view](h)
 ![Titan extruder side views](h)
