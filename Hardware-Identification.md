@@ -42,7 +42,7 @@ Luxuri only supports TJC model displays made by Nextion. Look for the following 
 **A valid model number**  
 
 
-## Identify Stepper Drivers
+## Identify Your Stepper Drivers
 To select the correct version of Luxuri, you need to determine which stepper drivers you have. Most Tenlog printers shipped with TMC2208 drivers, but if you are not sure, you can unplug a driver from the board to determine which type it is. The following should allow you to identify which 
 
 ### TMC 2208 - ***2208***
@@ -82,7 +82,7 @@ There have been several different extruders offered for the D3 printer line, but
 **Titan extruder side views**  
 
 
-## Identify Endstop Sensors
+## Identify Your Endstop Sensors
 Some of the Tenlog printers use mechanical switches for endstops, while others use optical sensors. You'll need to identify which type you have by finding the Y-axis endstop. Look at the rear of the top surface of the printer's base - under the bed at the back of the printer.
 
 ### Mechanical Sensor
@@ -103,7 +103,7 @@ Some of the Tenlog printers use mechanical switches for endstops, while others u
 None of the Tenlog printers come with a bed sensor so if you have one, you probably installed it yourself. If you want to install one, here are some instructions. The build flag is ***BLTouch***.
 
 
-## Identify AC Bed Heater
+## Do You Have An AC Bed Heater
 If you don't know if you have an AC bed heater, you almost certainly don't have one. It is a pretty ambitious upgrade that you probably would have done yourself. If you have one, look for build flag ***ACBed***.
 
 [How to install an AC Bed Heater](https://www.youtube.com/watch?v=1VyFejiKkSQ)
