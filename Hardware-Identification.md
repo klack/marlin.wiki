@@ -36,10 +36,10 @@ Luxuri only supports TJC model displays made by Nextion. Look for the following 
 * There is a model number printed on the display board that starts with the letters "TJC"
 
 ![Example of a TJC display](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_display/TJC4827X343_011_P02.jpg)  
-**Example of a TJC display  **  
+**Example of a TJC display**  
 
 ![A valid model number](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_display/TjcModelNumber.jpg)  
-**A valid model number  **  
+**A valid model number**  
 
 
 ## Identify Stepper Drivers
@@ -76,10 +76,10 @@ There have been several different extruders offered for the D3 printer line, but
 * They look like the following pictures:
 
 ![Titan extruder front view](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_extruders/HictopTitanExtruderFront.jpg)  
-**Titan extruder front view  **  
+**Titan extruder front view**  
 
 ![Titan extruder side views](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_extruders/HictopTitanExtruderSides.jpg)  
-**Titan extruder side views  **  
+**Titan extruder side views**  
 
 
 ## Identify Endstop Sensors
@@ -93,10 +93,10 @@ Some of the Tenlog printers use mechanical switches for endstops, while others u
 * Never makes physical contact with anything
 
 ![Optical Y Endstop](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_endstops/OpticalEndstop.jpg)  
-**Optical Y Endstop  **  
+**Optical Y Endstop**  
 
 ![Example Mechanical Endstop Switch](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_endstops/MechanicalEndstop.jpg)  
-**Example Mechanical Endstop Switch  **  
+**Example Mechanical Endstop Switch**  
 
 
 ## Do You Have A BLTouch Bed-Leveling Sensor
