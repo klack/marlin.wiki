@@ -22,8 +22,10 @@ Luxuri supports the older 8-bit mainboards sold by Tenlog and others, but does n
 * If your printer uses a full-sized SD card, Luxuri should be compatible. The 32-bit mainboards use a microSD card also known as a TF card.
 * If there is a version label on the board itself that is no greater than V2.X, Luxuri should be compatible. The first 32-bit board is V3.0.
 
+Example of a compatible mainboard version
 ![Example of a compatible mainboard version](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_mainboard/MainboardV2.jpg)
 
+The INCOMPATIBLE 32-bit V3.0 board
 ![The INCOMPATIBLE 32-bit V3.0 board](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_mainboard/32-bitMainBoard.jpg)
 
 
