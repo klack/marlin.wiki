@@ -60,10 +60,10 @@ To select the correct version of Luxuri, you need to determine which stepper dri
 * On the underside of the stepper driver (opposite the heat sink), there is no microchip with writing on it - the 4988 chip is on the top of the board under the heat sink where you cannot see it
 
 ![The underside of a TMC2209](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_steppers/TMC2209.jpg)  
-**The underside of a TMC2209  **  
+**The underside of a TMC2209**  
 
 ![The underside of an Allegro A4988](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_steppers/A4988.jpg)  
-**The underside of an Allegro A4988  **  
+**The underside of an Allegro A4988**  
 
 
 ## Identify Your Extruders
