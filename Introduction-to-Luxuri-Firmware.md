@@ -11,7 +11,6 @@ Luxuri Firmware provides open source Marlin 2 firmware that is compatible with c
 **If any of the following is true, you should probably NOT install Luxuri firmware:**
 * You have a Tenlog D3 **V2** and/or you have upgraded your main board to the new 32-bit version - v3.0 - Luxuri does not currently support this board
 * You are happy with the OEM firmware, and it has all the features you need
-* You do NOT have a Nextion TJC display in your printer (Luxuri is NOT compatible with DWIN displays)
 * You want to maintain the warranty on your printer, and/or you expect the factory support team to honor your requests
 
 If you are comfortable working on your own hardware and you aren't worried about your warranty, then the main reason to install Luxuri is that you want features not available in the proprietary OEM firmware. Luxuri firmware supports BLTouch and linear advance features, and precompiled builds are provided for most common hardware configurations. If you want other configurations that aren't precompiled, you can always download the code and compile it yourself.
