@@ -12,6 +12,7 @@ Luxuri firmware was created specifically to support the following printers. If y
 * Tenlog Hands 2
 * Tenlog D5
 * Tenlog D6
+* LNL D3
 
 
 ## Identify Your Mainboard
@@ -28,7 +29,9 @@ Luxuri supports the older 8-bit mainboards sold by Tenlog and others, but does n
 
 
 ## Identify Your Display
-Luxuri only supports TJC model displays made by Nextion. Look for the following to identify a compatible display board:
+Luxuri was created explicitly to support TJC model displays made by Nextion. If you have a board made by DWIN, there is a firmware available for that display that is discussed here that is compatible with Luxuri mainboard firmware, but if you have the DWIN screen, you are not REQUIRED to use Luxuri, and could install plain Marlin if you prefer.  
+
+Look for the following to identify a Nextion TJC display board:
 
 * The board itself is blue
 * There is a model number printed on the display board that starts with the letters "TJC"
@@ -38,6 +41,10 @@ Luxuri only supports TJC model displays made by Nextion. Look for the following 
 
 ![A valid model number](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_display/TjcModelNumber.jpg)  
 **A valid model number**  
+
+![Example of a DWIN display](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_display/DWINBoard.jpg)  
+**Example of a DWIN display**  
+
 
 
 ## Identify Your Stepper Drivers
