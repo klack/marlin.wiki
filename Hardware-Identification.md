@@ -16,7 +16,7 @@ Luxuri firmware was created specifically to support the following printers. If y
 
 
 ## Identify Your Mainboard
-Luxuri supports the older 8-bit mainboards sold by Tenlog and others, but does not currently support the new 32-bit mainboard of the new Tenlog D3 V2. Here are some things to look for to make sure your mainboard is compatible:
+Luxuri supports the older 8-bit mainboards sold by Tenlog and others, but does not currently support the 32-bit mainboard of the new Tenlog D3 V2. Here are some things to look for to make sure your mainboard is compatible:
 
 * If your printer uses a full-sized SD card, Luxuri should be compatible. The 32-bit mainboards use a microSD card also known as a TF card.
 * If there is a version label on the board itself that is no greater than V2.X, Luxuri should be compatible. The first 32-bit board is V3.0.
