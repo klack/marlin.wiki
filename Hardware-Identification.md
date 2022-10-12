@@ -31,7 +31,7 @@ Luxuri supports the older 8-bit mainboards sold by Tenlog and others, but does n
 ## Identify Your Display
 Luxuri was created explicitly to support TJC model displays made by Nextion. If you have a board made by DWIN, there is a firmware available for that display that is discussed here that is compatible with Luxuri mainboard firmware, but if you have the DWIN screen, you are not REQUIRED to use Luxuri, and could install plain Marlin if you prefer.  
 
-Look for the following to identify a Nextion TJC display board:
+### Look for the following to identify a Nextion TJC display board:
 
 * The board itself is blue
 * There is a model number printed on the display board that starts with the letters "TJC"
