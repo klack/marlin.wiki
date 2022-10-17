@@ -42,7 +42,7 @@ If you find there is a combination missing, let us know and we will add a build 
 Verify you have a compatible hardware configuration. [This page can help you identify your hardware.](https://github.com/klack/marlin/wiki/Hardware-Identification) Take pictures of the insides of your machine and submit them to #machine-pics in the Discord channel if you are unsure.
 
 ### Install Display Firmware
-If you have a TJC Display, use the following instructions to install Luxuri firmware. If you have a DWIN screen, this install is outside the scope of these instructions, you can find more information on [this page.]()
+If you have a TJC Display, use the following instructions to install Luxuri firmware. If you have a DWIN screen, this install is outside the scope of these instructions, you can find more information on [this page.](https://github.com/klack/marlin/wiki/DWIN-Display-Notes)
 
 1. Download the touchscreen firmware binary from [this repository](https://drive.google.com/drive/folders/1EkIQ-dr1vHxTa2snIMHxBTEO7lHJacrt). Look for a .tft file in the 'TJC Touch Screen' folder.
 
