@@ -35,14 +35,17 @@ Luxuri was created explicitly to support TJC model displays made by Nextion. If 
 
 * The board itself is blue
 * There is a model number printed on the display board that starts with the letters "TJC"
+* The X3 version of the TJC board is explicitly supported by Luxuri - the X2 board should function, but may have some graphical bugs
+  * Example ***X3*** model number: TJC4827***X3***343
+  * Example ***X2*** model number: TJC4827***X2***243
 
 ![Example of a TJC display](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_display/TJC4827X343_011_P02.jpg)  
 **Example of a TJC display**  
 
-![A valid model number](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_display/TjcModelNumber.jpg)  
-**A valid model number**  
+![A valid X3 model number](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_display/TjcModelNumber.jpg)  
+**A valid X3 model number**  
 
-![Example of a DWIN display](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_display/DWINBoard.jpg)  
+![Example of a DWIN display](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/ident_display/DWIN.jpg)  
 **Example of a DWIN display**  
 
 
