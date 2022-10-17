@@ -75,6 +75,6 @@ Before using your new firmware, there are some configuration tasks that must be 
 1. ***PID Autotune*** - On the TJC display, navigate to Settings -> PID Tune, and run the automated procedure - This sets the parameters that allow the heating algorithm to maintain a consistent temperature.
 
 ## Download Links
-[Compiled binaries](https://drive.google.com/drive/folders/1EkIQ-dr1vHxTa2snIMHxBTEO7lHJacrt)
+[Compiled binaries](https://drive.google.com/drive/folders/1EkIQ-dr1vHxTa2snIMHxBTEO7lHJacrt)  
 [Source code](https://github.com/klack/marlin)
 
