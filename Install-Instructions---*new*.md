@@ -57,7 +57,7 @@ If you have a TJC Display, use the following instructions to install Luxuri firm
 ### Install Mainboard Firmware ###
 There are several ways to load the firmware onto the mainboard. These instructions are only going to cover the simplest method.
 
-1. [Download the Luxuri firmware binary for your printer configuration](https://drive.google.com/drive/folders/1EkIQ-dr1vHxTa2snIMHxBTEO7lHJacrt) (or compile from source). The binary file will be a `firmware.hex` file or possibly `firmware.bin`.
+1. [Download the Luxuri firmware binary for your printer configuration](https://drive.google.com/drive/folders/1EkIQ-dr1vHxTa2snIMHxBTEO7lHJacrt) (or compile from [source](https://github.com/klack/marlin)). The binary file will be a `firmware.hex` file or possibly `firmware.bin`.
 
 1. Copy the firmware binary file onto an empty SD card.
 
@@ -68,7 +68,7 @@ There are several ways to load the firmware onto the mainboard. These instructio
 1. Proceed to post-install configuration.
 
 ### Post Install Configuration ###
-Before using your new firmware, there are several configuration tasks that must be completed.
+Before using your new firmware, there are some configuration tasks that must be completed.
 
 1. ***Reset Settings*** - On the TJC display, navigate to Settings and press `Reset` - This will reformat the EEPROM storage to be compatible with the new firmware.
 
