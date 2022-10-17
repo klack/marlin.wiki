@@ -50,7 +50,9 @@ If you have a TJC Display, use the following instructions to install Luxuri firm
 
 1. Open the bottom cover of the printer to access the microSD card reader on the TJC display board. ***WARNING: When removing the bottom cover, be careful of the fan wires.***
 
-1. Insert the microSD card into the reader on the TJC display and power on the printer, then wait for the screen to finish flashing.  Remove the microSD card.
+1. Insert the microSD card into the reader on the TJC display and power on the printer, then wait for the screen to finish flashing.
+
+1. Remove the microSD card.
 
 1. Proceed to install mainboard firmware.
 
