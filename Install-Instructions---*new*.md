@@ -2,6 +2,8 @@
 
 **This firmware is a community effort and is not affiliated with Tenlog, Hictop, Copymaster, LNL, Nextion, TJC or other distributers.  You assume all risk and liability by installing this firmware. It is standard practice for a manufacturer to void your warranty for installing a custom firmware.**
 
+## THIS FIRMWARE DOES NOT CURRENTLY SUPPORT THE 32-BIT MAINBOARD ON THE TL-D3 V2
+
 ***
 
 ## Installation
@@ -57,15 +59,23 @@ If you have a TJC Display, use the following instructions to install Luxuri firm
 1. Proceed to install mainboard firmware.
 
 ### Install Mainboard Firmware ###
-There are several ways to load the firmware onto the mainboard. These instructions are only going to cover the simplest method.
+There are several ways to load the firmware onto the mainboard. These instructions are only going to discuss using PrusaSlicer, but it is possible to use Cura or xloader or numerous other programs.
 
 1. [Download the Luxuri firmware binary for your printer configuration](https://drive.google.com/drive/folders/1EkIQ-dr1vHxTa2snIMHxBTEO7lHJacrt) (or compile from [source](https://github.com/klack/marlin)). The binary file will be a `firmware.hex` file or possibly `firmware.bin`.
 
-1. Copy the firmware binary file onto an empty SD card.
+1. If you do not have PrusaSlicer installed on a computer, [install that next](https://www.prusa3d.com/page/prusaslicer_424/).
 
-1. Power off the printer, and insert the SD card into the SD card reader on the mainboard.
+1. Run PrusaSlicer. If the Configuration Wizard window pops up, you can click `Cancel` to skip this step.  
+![Prusa Configuration Wizard](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/install_instructions/PrusaSlicerConfigWizard.jpg)
 
-1. Power the printer on, and wait for it to boot fully.
+1. In PrusaSlicer, navigate to **Configuration -> Flash Printer Firmware**
+
+1. In the window that appears, select the firmware binary file you downloaded, and select the COM port that represents your printer. It may look like the example below.  
+![Prusa Configuration Wizard](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/install_instructions/PrusaFirmwareFlasherScreen.jpg)
+
+1. Click the `Flash!` button to start installing firmware.
+
+1. Wait for the flash procedure to finish.
 
 1. Proceed to post-install configuration.
 
