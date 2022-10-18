@@ -1,7 +1,7 @@
 ## What is Luxuri Firmware? 
 Luxuri Firmware provides open source Marlin 2 firmware that is compatible with certain printers made by Tenlog, Hictop, or Copymaster that use a TJC display made by Nextion. In particular, this firmware supports Tenlog D3 models that use an 8-bit main board.
 
-###Luxuri firmware is comprised of:
+### Luxuri firmware is comprised of:
 * Lux Framework - A Model View Controller Framework for Nextion and TJC devices
 * Luxuri - A printer application built on top of the Lux Framework
 * The accompanying Marlin 2 firmware for Tenlog machines
