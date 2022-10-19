@@ -29,4 +29,4 @@ Over the years, the Tenlog line of IDEX printers has shipped under several diffe
 * [Do You Have An AC Bed?](https://github.com/klack/marlin/wiki/Hardware-Identification#do-you-have-an-ac-bed-heater)
 
 
-If your printer is compatible, you can proceed to [Installation](https://github.com/klack/marlin/wiki/Installation)
+If your printer is compatible, you can proceed to [Installation](https://github.com/klack/marlin/wiki/Install-Instructions)
