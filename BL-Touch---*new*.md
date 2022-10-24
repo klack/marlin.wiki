@@ -80,24 +80,24 @@ This process requires a terminal to send G-code commands to the printer. It is c
 
 1. Use the movement buttons to place the tip of the nozzle onto the front corner of the blue painter's tape. If you are off by a millimeter or two, it's probably fine.
 
-1. Write down the X and Y coordinates displayed on the screen. These are the nozzle coordinates **<Nx>** and **<Ny>**.
-    - **Example:** <Nx> = 28, <Ny> = 33
+1. Write down the X and Y coordinates displayed on the screen. These are the nozzle coordinates **\<Nx\>** and **\<Ny\>**.
+    - **Example:** \<Nx\> = 28, \<Ny\> = 40
 
 1. Deploy the BLTouch probe by entering `M401` in the terminal.
 
 1. Use the movement buttons to place the tip of the BLTouch probe onto the front corner of the blue painter's tape.
 
-1. Write down the X and Y coordinates displayed on the screen. These are the probe coordinates **<Px>** and **<Py>**.
-    - **Example:** <Px> = 67, <Py> = 38
+1. Write down the X and Y coordinates displayed on the screen. These are the probe coordinates **\<Px\>** and **\<Py\>**.
+    - **Example:** \<Px\> = 67, \<Py\> = 38
 
-1. Do some simple math to calculate the offsets **<Ox>** and **<Oy>**. Be aware that the results will probably be negative.
-    - **<Nx> - <Px> = <Ox>**
-    - **<Ny> - <Py> = <Oy>**
-    - **Example:** <Nx>(28) - <Px>(67) = <Ox>(-39)
-    - **Example:** <Ny>(33) - <Py>(38) = <Oy>(-5)
+1. Do some simple math to calculate the offsets **\<Ox\>** and **\<Oy\>**. Be aware that the results may be negative.
+    - **\<Nx\> - \<Px\> = \<Ox\>**
+    - **\<Ny\> - \<Py\> = \<Oy\>**
+    - **Example:** \<Nx\>***28*** - \<Px\>***67*** = \<Ox\>***-39***
+    - **Example:** \<Ny\>***40*** - \<Py\>***38*** = \<Oy\>***2***
 
 1. Enter the X and Y offsets in the printer - in a terminal, enter `M851 X<Ox> Y<Oy> Z0`
-    - **Example:** `M851 X-39 Y-5 Z0`
+    - **Example:** `M851 X-39 Y2 Z0` - Note that the value of \<Ox\> is entered with a minus sign because it is negative
 
 1. Save your changes to EEPROM - in a terminal, enter `M500`
 
@@ -147,5 +147,6 @@ This procedure creates a map of the irregular shape of your printer bed and stor
 ### Enable Auto-leveling
 
 1. Add the following line to the 'Start G-code' of your slicer: `G29 A F10 S1` - this tells the printer to activate auto-leveling with a fade height of 10mm and use the bed mesh stored in memory slot 1.
+
 
 
