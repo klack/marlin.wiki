@@ -125,7 +125,7 @@ This process requires a terminal to send G-code commands to the printer. It is c
 
 
 ### Generate Bed Mesh
-This procedure creates a map of the irregular shape of your printer bed and stores it for later use. Before doing this, it's a good idea to ![tram your bed]() to make sure the bed is level to the printer frame.
+This procedure creates a map of the irregular shape of your printer bed and stores it for later use. Before doing this, it's a good idea to ![tram your bed to the printer frame]() to make sure the bed is as level as possible.
 
 1. From a terminal, enter `G34`. This synchronizes the two Z motors to level the gantry to the bed.
 
