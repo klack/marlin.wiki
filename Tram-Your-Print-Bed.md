@@ -12,7 +12,7 @@ If you remove the bed surface during this procedure, it may improve your results
 
 1. Chose a corner of the print bed, and use the depth gauge on your calipers to measure the distance from the top of the bed at that corner down to the printer base. Try to keep the gauge as vertical as possible while taking the measurement.  
 ![Bed Height Measurement](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/bed_tramming/BedHeightMeasurement.jpg)  
-**Note the spring - compressed, but not completely**
+**\*Note the spring - compressed, but not completely\***
 
 1. Use the knob on your calipers to lock them in this position. Next, we will try to match the other 3 corners to this measurement.
 
