@@ -12,7 +12,7 @@ It would be prudent to first install Luxuri firmware that does NOT use the BLTou
 ### Parts
 Before attempting to install a BLTouch, you should collect the following parts:
 - [A BLTouch sensor](https://www.antclabs.com/) - Many people believe the original made by ANTCLABS is superior to the cheaper copies.
-- 2 meters of extension cable - you can make your own cable or google 'ANTCLABS SM-DU-2000' or here are some options:
+- 2 meters of extension cable - most of the available bltouch extension cables are too short - you can make your own cable or google 'ANTCLABS SM-DU-2000' or here are some options:
     - [option](https://www.newegg.com/p/298-00BE-00005)
     - [option](https://www.partsbuilt.com/ext-cbl-2m-bltouch-dupont/)
 - Electrical tape
