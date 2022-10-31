@@ -30,7 +30,7 @@ Before attempting to install a BLTouch, you should collect the following parts:
 1. Connect the extension cable to the sensor, and loop the extension cable over the top of the printer frame alongside the extruder cable. Make sure the extension cable won't bind during operation so it does not pull on the sensor or it may unplug itself, or possibly affect sensor measurements. Attach the BLTouch cable to the extruder cable with zip ties at regular intervals all the way back to the connector at the far end of the extruder cable.
 
 1. Look at the wiring attached to your BLTouch sensor. The next instructions refer to the color scheme used by ANTCLABS pictured below. If your wires are colored differently or attach to the sensor in a different order, make note of it, and adjust accordingly for subsequent instructions. **Incorrect wiring could damage your sensor or your printer mainboard!**  
-![BLTouch wiring](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/bltouch/BLTouch_wiring.jpg)  
+![BLTouch wiring](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/bltouch/BLTouch_Wiring.jpg)  
 **BLTouch Wiring**
 
 1. Look at the end of your extension cable away from the sensor. It is likely that the brown, red, and orange wires all terminate in a single DuPont connector arranged in that order. If that is the case, you must rearrange the wires into the order brown->orange->red. You can remove a wire from the connector by using a small pick (tweezer, thumb tack, anything with a sharp tip) to pry up the plastic tab that locks the wire in place and gently pulling the wire to free the pin. Make sure the plastic tab is bent back down before reinserting the pin. [This video shows the procedure.](https://www.youtube.com/watch?v=-InoAbkNVdQ&t=10s)
@@ -115,7 +115,7 @@ This process requires a terminal to send G-code commands to the printer. It is c
 ![Octoprint Menu](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/bltouch/OctoprintMenu.jpg)  
 **Octoprint Menu**
 
-1. While continuously sliding the paper around to feel for resistance, repeatedly press the down-arrow of the 'Adjust Z' button until you feel resistance on the paper. **Note:** The arrows move the print head in increments of 0.02mm which is so small you may doubt anything is happening. You can put a finger on the shaft of one of the Z stepper motors to confirm that they are moving.
+1. While continuously sliding the paper around to feel for resistance, repeatedly press the down-arrow of the 'Adjust Z' button until you feel resistance on the paper. **Note:** The arrows move the print head in increments of 0.02mm which is so small you may doubt anything is happening. You can put a finger on the shaft of one of the Z-axis stepper motors to confirm that they are moving.
 
 1. There should be a fair amount of resistance when sliding the paper. Ideally the nozzle should be as close to the print bed as possible without touching. A sheet of paper is roughly 0.07mm thick so once you feel the first whisper of resistance, you can probably press the down button 2 or 3 more times.
 
@@ -125,9 +125,9 @@ This process requires a terminal to send G-code commands to the printer. It is c
 
 
 ### Generate Bed Mesh
-This procedure creates a map of the irregular shape of your printer bed and stores it for later use. Before doing this, it's a good idea to ![tram your bed to the printer frame](https://github.com/klack/marlin/wiki/TramYourPrintBed) to make sure the bed is as level as possible.
+This procedure creates a map of the irregular shape of your printer bed and stores it for later use. Before doing this, it's a good idea to [tram your bed to the printer frame](https://github.com/klack/marlin/wiki/TramYourPrintBed) to make sure the bed is as level as possible.
 
-1. From a terminal, enter `G34`. This synchronizes the two Z motors to level the gantry to the bed.
+1. From a terminal, enter `G34`. This synchronizes the two Z-axis motors to level the gantry to the bed.
 
 1. From the terminal, enter `G28` to home all the axes.
 
