@@ -22,7 +22,6 @@ Stepper Drivers:
   Allegro A4988 = A4988
   TMC 2208 = 2208
   TMC 2209 = 2209
-  TMC 2209 for BTT SKR Pro, Octopus = Driver2209BTTSKRPRO
 Y Endstop Type (Default is manual switch):
   Optical Y = OpticalY
 Probes:
@@ -34,7 +33,6 @@ Acessories:
   AC Mains Heat Bed = ACBed
   Big Tree Tech Smart Filamant Sensor = BTTSFR
 Alternate Boards:
-  Big Tree Tech SKR Pro = BTTSKRPRO
   Big Tree Tech Octopus = OCTOPUS
 
 If you find there is a combination missing, let us know and we will add a build for it.
