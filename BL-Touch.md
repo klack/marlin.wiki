@@ -146,7 +146,7 @@ This procedure creates a map of the irregular shape of your printer bed and stor
 
 ### Enable Auto-leveling
 
-1. Add the following line to the 'Start G-code' of your slicer: `G29 A F10 S1` - this tells the printer to activate auto-leveling with a fade height of 10mm and use the bed mesh stored in memory slot 1.
+1. Add the following line to the 'Start G-code' of your slicer: `G29 A F10 S1` - this tells the printer to activate auto-leveling with a fade height of 10mm and use the bed mesh stored in memory slot #1.
 
 
 
