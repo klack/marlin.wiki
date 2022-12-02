@@ -139,7 +139,7 @@ This procedure creates a map of the irregular shape of your printer bed and stor
 
 1. Look at the output from the previous command. If you see a lot of '0.000' values in the output, that means there are more points that need to be estimated. Run the `G29 P3 T` command until the output stops changing. A total of 5 times is probably more than enough. You can't hurt anything by running it too many times.
 
-1. Save the calculated mesh in slot #1 by entering `G29 S1`
+1. Save the calculated mesh in memory slot #1 by entering `G29 S1`
 
 1. You will need to redo this Generate Bed Mesh procedure any time your bed changes such as if you change the bed surface or turn one of the bed adjustment knobs.
 
