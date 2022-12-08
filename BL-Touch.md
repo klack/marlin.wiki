@@ -129,8 +129,6 @@ This procedure creates a map of the irregular shape of your printer bed and stor
 
 1. From a terminal, enter `G34`. This synchronizes the two Z-axis motors to level the gantry to the bed.
 
-1. From the terminal, enter `G28` to home all the axes.
-
 1. Enter `G29 P0` to clear out any stored bed mesh.
 
 1. Enter `G29 P1` to begin mesh generation. This will probe many points on your print bed and will take a while. Maybe 10 or 15 minutes.
