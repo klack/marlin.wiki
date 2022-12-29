@@ -44,7 +44,7 @@ Verify you have a compatible hardware configuration. [This page can help you ide
 ### Install Display Firmware
 If you have a TJC Display, use the following instructions to install Luxuri firmware. If you have a DWIN screen, this install is outside the scope of these instructions, you can find more information on [this page.](https://github.com/klack/marlin/wiki/DWIN-Display-Notes)
 
-1. Download the touchscreen firmware binary from [this repository](https://drive.google.com/drive/folders/1EkIQ-dr1vHxTa2snIMHxBTEO7lHJacrt). Look for a .tft file in the 'TJC Touch Screen' folder.
+1. Download the touchscreen firmware binary from [this repository](https://drive.google.com/drive/folders/13eZVIHDf0QYgfESdQREMkAbhrvMHrral). Look for a .tft file in the 'TJC Touch Screen' folder.
 
 1. Power off the printer.
 
@@ -59,7 +59,7 @@ If you have a TJC Display, use the following instructions to install Luxuri firm
 ### Install Mainboard Firmware ###
 There are several ways to load the firmware onto the mainboard. These instructions are only going to discuss using PrusaSlicer, but it is possible to use Cura or xloader or numerous other programs.
 
-1. [Download the Luxuri firmware binary for your printer configuration](https://drive.google.com/drive/folders/1EkIQ-dr1vHxTa2snIMHxBTEO7lHJacrt) (or compile from [source](https://github.com/klack/marlin)). The binary file will be a `firmware.hex` file or possibly `firmware.bin`.
+1. [Download the Luxuri firmware binary for your printer configuration](https://drive.google.com/drive/folders/13eZVIHDf0QYgfESdQREMkAbhrvMHrral) (or compile from [source](https://github.com/klack/marlin)). The binary file will be a `firmware.hex` file or possibly `firmware.bin`.
 
 1. If you do not have PrusaSlicer installed on a computer, [install that next](https://www.prusa3d.com/page/prusaslicer_424/).
 
