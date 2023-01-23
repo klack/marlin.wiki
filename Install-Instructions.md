@@ -7,7 +7,8 @@
 ***
 
 ## Installation
-**WARNING:** Turn the power off before unplugging extruder cables.
+**WARNING:** Turn the power off before unplugging extruder cables.  
+**WARNING:** Do not reuse any values from your old firmware.
 
 To install Luxuri firmware, we need to flash both the mainboard and display separately.  Firmware is precompiled for most common hardware combinations.  Choose your firmware file based on your machine's hardware configuration using the flags listed below. If you need help determining your hardware configuration, find it [here.](https://github.com/klack/marlin/wiki/Hardware-Identification)
 
