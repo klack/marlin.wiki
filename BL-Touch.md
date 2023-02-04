@@ -37,7 +37,7 @@ Before attempting to install a BLTouch, you should collect the following parts:
 
 1. Locate the two optical Z-stop sensors that came on your printer, one on either side of the bed. Each should have three wires leading to a connector on the side of the machine. Disconnect both connectors. In the next steps, you will connect the BLTouch extension wires to the connectors that lead into the base of the machine.
 
-1. Test with a multimeter, that the red wires coming from each endstop are actually 5V.  If not, you will need to find 5V and adjust accordingly.
+1. Test with a multimeter, that the red wires coming from each endstop is actually 5V.  If not, you will need to find 5V and adjust accordingly.
 
 1. To the RIGHT side of the machine, near the E2 print head, make the connections listed below:
    - **BLTouch	-> Printer Right Side**  
