@@ -35,28 +35,36 @@ Before attempting to install a BLTouch, you should collect the following parts:
 
 1. Look at the end of your extension cable away from the sensor. It is likely that the brown, red, and orange wires all terminate in a single DuPont connector arranged in that order. If that is the case, you must rearrange the wires into the order brown->orange->red. You can remove a wire from the connector by using a small pick (tweezer, thumb tack, anything with a sharp tip) to pry up the plastic tab that locks the wire in place and gently pulling the wire to free the pin. Make sure the plastic tab is bent back down before reinserting the pin. [This video shows the procedure.](https://www.youtube.com/watch?v=-InoAbkNVdQ&t=10s)
 
-1. Locate the two optical Z-stop sensors that came on your printer, one on either side of the bed. Each should have three wires leading to a connector on the side of the machine. Disconnect both connectors. In the next steps, you will connect the BLTouch extension wires to the connectors that lead into the base of the machine.
+1. Locate the two optical Z-stop sensors that came on your printer, one on either side of the bed. Each should have three wires leading to a connector on the side of the machine. Disconnect both connectors. In the next steps, you will connect the BLTouch extension wires to the connectors that lead into the base of the machine. (*These connectors are 3-pin JST SM type connectors if you want to buy some and make your install cleaner.*)
 
-1. Test with a multimeter, that the red wires coming from each endstop is actually 5V.  If not, you will need to find 5V and adjust accordingly.
+1. **Previous versions of these instructions used wire colors coming from the printer to assign connections. Unfortunately, the manufacturers do not use consistent wire colors so this is invalid. Instead, use the image below to identify the pins on the connectors coming from the body of the printer.**  
+![ZStop Connector Pins](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/bltouch/ZStopConnectorPins.jpg)  
+**ZStop Connector Pins**
+
+***Note: To confirm your install is correct, you can test pin 3 on the connector coming from the printer. When powered, it should read +5 volts.  If not, you will need to find the 5V pin and adjust accordingly.***
 
 1. To the RIGHT side of the machine, near the E2 print head, make the connections listed below:
    - **BLTouch	-> Printer Right Side**  
-   - Red -> Red  
-   - Orange -> Green  
-   - Brown -> White  
+   - Brown -> Pin-1  
+   - Orange -> Pin-2  
+   - Red -> Pin-3  
 ![BLTouch Wiring to Z2 Endstop](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/bltouch/ConnectionZ2Stop.jpg)  
 **BLTouch Wiring to Z2 Endstop**
 
 1. To the LEFT side of the machine, near the E1 print head, make the connections listed below:
    - **BLTouch	-> Printer Left Side**  
-   - White -> Green
-   - Black -> White  
+   - Black -> Pin-1  
+   - White -> Pin-2  
 ![BLTouch Wiring to Z1 Endstop](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/bltouch/ConnectionZ1Stop.jpg)  
 **BLTouch Wiring to Z1 Endstop**
 
 1. Double-check all your wiring. This is especially important if your wires are different than those described here. **Incorrect wiring could damage your sensor or your mainboard when you turn the machine on!**
 
 1. Use electrical tape to secure any connections that seem insecure. A loose connection can cause erratic behavior that can be very difficult to diagnose.
+
+1. If you wish to wire your BLTouch directly to the main board, below is a reference for where the BLTouch wires should go. You can ignore this if you already connected your bltouch to the external wires as explained above.  
+![BLTouch Wiring Direct to Main Board](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/bltouch/DirectWiring.jpg)  
+**BLTouch Wiring Direct to Main Board**
 
 1. If you have not yet installed a BLTouch-compatible version of the Luxuri firmware, [do that now](https://github.com/klack/marlin/wiki/Install-Instructions).
 
@@ -147,6 +155,3 @@ This procedure creates a map of the irregular shape of your printer bed and stor
 ### Enable Auto-leveling
 
 1. Add the following line to the 'Start G-code' of your slicer so it runs at the start of every print: `G29 A F10 S1` - this tells the printer to activate auto-leveling with a fade height of 10mm and use the bed mesh stored in memory slot #1.
-
-
-
