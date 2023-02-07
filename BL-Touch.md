@@ -41,7 +41,7 @@ Before attempting to install a BLTouch, you should collect the following parts:
 ![ZStop Connector Pins](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/bltouch/ZStopConnectorPins.jpg)  
 **ZStop Connector Pins**
 
-***Note: To confirm your install is correct, you can use a voltmeter to test pin 3 on the connector coming from the printer. When powered, it should read +5 volts.  If not, you will need to find the 5V pin and adjust accordingly.***
+    ***Note: To confirm your install is correct, you can use a voltmeter to test pin 3 on the connector coming from the printer. When powered, it should read +5 volts.  If not, you will need to find the 5V pin and adjust accordingly.***
 
 1. To the RIGHT side of the machine, near the E2 print head, make the connections listed below:
    - **BLTouch	-> Printer Right Side**  
