@@ -6,7 +6,7 @@ If you have a lot of experience with 3D printing, and a lot of experience instal
 ![BLTouch Wiring Direct to Main Board](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/bltouch/DirectWiring.jpg)
 ![BLTouch wiring](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/bltouch/BLTouch_Wiring.jpg)  
 
-## Installing a BLTouch
+## Installing a BLTouch - Complete Guide
 These instructions are intended for beginners. There are other more elegant ways to install a BLTouch, but these instructions intend to keep the procedure as simple as possible.
 
 ### Install Firmware
