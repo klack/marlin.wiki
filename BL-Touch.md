@@ -1,6 +1,11 @@
 ## What is a BLTouch?
 If you are here, you probably already know what a BLTouch bed level sensor is, but if not there are lots of videos on YouTube that can explain it. [Here's one.](https://www.youtube.com/watch?v=eF060dBEnfs) Luxuri firmware offers precompiled firmware builds that support the BLTouch bed sensor. This page explains how to install a BLTouch on a Tenlog D3-style printer, and covers some basic usage.
 
+## Quick Reference for Experts
+If you have a lot of experience with 3D printing, and a lot of experience installing accessories on various printers, you may want to wire your BLTouch directly to the main board. If so, the following two images might be all you're looking for. It is the wiring reference for the 8-bit main board. If this does not make immediate sense to you, please keep reading.  
+![BLTouch Wiring Direct to Main Board](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/bltouch/DirectWiring.jpg)
+![BLTouch wiring](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/bltouch/BLTouch_Wiring.jpg)  
+
 ## Installing a BLTouch
 These instructions are intended for beginners. There are other more elegant ways to install a BLTouch, but these instructions intend to keep the procedure as simple as possible.
 
@@ -61,10 +66,6 @@ Before attempting to install a BLTouch, you should collect the following parts:
 1. Double-check all your wiring. This is especially important if your wires are different than those described here. **Incorrect wiring could damage your sensor or your mainboard when you turn the machine on!**
 
 1. Use electrical tape to secure any connections that seem insecure. A loose connection can cause erratic behavior that can be very difficult to diagnose.
-
-1. If you wish to wire your BLTouch directly to the main board, below is a reference for where the BLTouch wires should go. You can ignore this if you already connected your bltouch to the external wires as explained above.  
-![BLTouch Wiring Direct to Main Board](https://github.com/klack/marlin/blob/lux-marlin-2.0.9.2/docs/bltouch/DirectWiring.jpg)  
-**BLTouch Wiring Direct to Main Board**
 
 1. If you have not yet installed a BLTouch-compatible version of the Luxuri firmware, [do that now](https://github.com/klack/marlin/wiki/Install-Instructions).
 
