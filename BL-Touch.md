@@ -26,6 +26,7 @@ Before attempting to install a BLTouch, you should collect the following parts:
   - [Tenlog BMG (2021)](https://cults3d.com/en/3d-model/tool/bltouch-bracket-mount-for-tenlog-tl-d3-pro)
   - [Hictop Titan](https://github.com/klack/marlin/blob/master/docs/Titan-BL_Touch-Mount.stl)
   - [Tenlog Original](https://www.thingiverse.com/thing:4726829)
+  - [Hictop Original - same as Tenlog?](https://www.printables.com/model/396327-mount-for-a-bltouch-for-the-hictop-d3-herotenlog-d)
 
 ### Instructions
 1. Using the mounting hardware you printed earlier, attach the BLTouch to your E1 (left hand) extruder. Ensure that the tip of the sensor pin, when retracted, is in the range 2.3 to 4.3mm above the tip of the nozzle as shown in the diagram below. The sensor should be located to the front or left side of the extruder. If on the right, it will collide with the E2 extruder.  
