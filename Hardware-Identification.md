@@ -112,7 +112,7 @@ None of the Tenlog printers come with a bed sensor so if you have one, you proba
 
 
 ## Do You Have An AC Bed Heater
-If you don't know if you have an AC bed heater, you almost certainly don't have one. It is a pretty ambitious upgrade that you probably would have done yourself. If you want to install one, [here's how](https://www.youtube.com/watch?v=1VyFejiKkSQ).
+If you don't know if you have an AC bed heater, you almost certainly don't have one. It is a pretty ambitious upgrade that you probably would have done yourself. If you want to install one, [here's how](https://www.youtube.com/watch?v=1VyFejiKkSQ). Or check out [this writeup](https://printionario.com/2022/02/21/how-i-made-my-tenlog-tl-d3-pro-a-modern-printer-part-1-hotbed/)
 
 If you do this install on a Tenlog printer, you will need to increase your bed temperature by about 10 degrees C to compensate for the heater being farther from the bed surface.
 
